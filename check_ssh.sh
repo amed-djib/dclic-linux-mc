@@ -7,3 +7,4 @@ ss -tnp | grep :22
 echo "=== Dernières connexions ==="
 tail -5 /var/log/auth.log
 echo "Nginx health check completed successfully."
+fybbskk
